@@ -1,0 +1,27 @@
+================================================================================
+BACKTEST 1 YEAR: 2025-01-01 to 2026-03-25
+================================================================================
+
+Period: 2025-01-01 00:00:00 to 2026-03-25 00:00:00
+Total bars: 10753
+Duration: 448 days
+
+MODEL CONFIG
+Hybrid mode: True
+HMM weight: 0.3
+Simple weight: 0.7
+Min trend prob: 0.5
+Min confidence: 0.4
+
+PERFORMANCE SUMMARY
+Total Trades: 223
+Win Rate: 85.20%
+Profit Factor: 7.74
+Total Return: +1653.82%
+Avg Return/Trade: +1.31%
+Max Drawdown: -8.18%
+Avg Trades/Month: 14.9
+
+DIRECTION BREAKDOWN
+LONG: 75 trades, WR: 81.3%, Avg: +1.26%
+SHORT: 148 trades, WR: 87.2%, Avg: +1.33%
